@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 import org.w3c.dom.events.Event;
-
+//контроллер логов
 @RestController
 public class LogController {
 private static final Logger log = LoggerFactory.getLogger ( LogController.class );
